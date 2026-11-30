@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://medericasarcasquenum.github.io/sitemap.xml
